@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Secure Dispatch - SOLE ARCHIVE</title>
+  <link rel="stylesheet" href="contact.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+   <!-- TOP NAVIGATION (Reused from your design) -->
+   <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-left-brand">
+                <span class="nav-badge">PRO</span>
+                <a href="index.html" class="logo">SOLE ARCHIVE</a>
+            </div>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="hamburger-menu" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-links"> 
+                <a href="index.html">HOME</a>
+                <div class="dropdown">
+                    <a href="COLLABORATIVE HUBS.html" class="dropdown-btn">
+                        COLLECTIONS <span class="arrow">▼</span>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#">Jordan Vault '85</a>
+                        <a href="#">Cactus Jack Series</a>
+                    </div>
+                </div>
+                <a href="authenticity.html">AUTHENTICITY</a>
+                <a href="contact.html" class="active">CONTACT</a>
+            </nav>
+
+            <div class="nav-right">
+                <div class="search-bar">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" placeholder="SEARCH ARCHIVE">
+                </div>
+            </div>
+        </div>
+    </header>
+
+  <!-- MAIN CONTACT CONTAINER -->
+  <main class="container">
+    
+    <div class="breadcrumb">HOME / CONTACT & DISPATCH</div>
+
+    <div class="header-section">
+      <h1 class="page-title">SECURE TELEMETRY // CONTACT US</h1>
+      <p class="page-subtitle">For vault acquisitions, forensic authentication inquiries, or custodial support services.</p>
+    </div>
+
+    <!-- CONTACT GRID SECTION -->
+    <div class="contact-grid">
+      
+      <!-- LEFT: INFO & CHANNELS -->
+      <div class="contact-info-card">
+        <h3>COMMUNICATION CHANNELS</h3>
+        <p class="info-desc">Our curatorial desk responds to encrypted telemetry within a 4-hour window globally.</p>
+        
+        <div class="info-item">
+          <span class="i-label">PRIMARY DESK</span>
+          <strong>concierge@solearchive.org</strong>
+        </div>
+        
+        <div class="info-item">
+          <span class="i-label">FORENSIC LABS</span>
+          <strong>authentication@solearchive.org</strong>
+        </div>
+
+        <div class="info-item">
+          <span class="i-label">GLOBAL VAULT HQ</span>
+          <span>North America / West Africa Operational Hubs</span>
+        </div>
+
+        <div class="crypto-badge-box">
+          <span>🔒 PGP SECURE KEY AVAILABLE FOR VERIFIED COLLECTORS</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: THE FORM -->
+      <div class="contact-form-card">
+        <h3>SUBMIT DISPATCH QUERY</h3>
+        
+        <form class="archive-form">
+          <div class="form-group">
+            <label>COLLECTOR NAME</label>
+            <input type="text" placeholder="e.g. Omisakin Bright" required>
+          </div>
+
+          <div class="form-group">
+            <label>ENCRYPTED EMAIL</label>
+            <input type="email" placeholder="collector@vault-network.io" required>
+          </div>
+
+          <div class="form-group">
+            <label>INQUIRY CLASSIFICATION</label>
+            <select class="form-select">
+              <option>Vault Acquisition / Escrow</option>
+              <option>Condition Grading & Authentication</option>
+              <option>Insured Global Transit Inquiry</option>
+              <option>General Support</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>MESSAGE SPECIFICATION</label>
+            <textarea rows="5" placeholder="Enter details regarding SKU, item specs, or logistics..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-dark-submit">TRANSMIT DISPATCH ➔</button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER (Reused) -->
+  <footer class="footer">
+    <!-- Footer content matches your existing pages -->
+  </footer>
+</body>
+</html>

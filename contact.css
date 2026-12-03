@@ -1,0 +1,127 @@
+/* CONTACT PAGE SPECIFIC LAYOUT */
+.page-subtitle {
+    font-size: 13px;
+    color: #666;
+    margin-top: 6px;
+    margin-bottom: 30px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.contact-info-card, .contact-form-card {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    padding: 30px;
+}
+
+.contact-info-card h3, .contact-form-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.info-desc {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 24px;
+}
+
+.info-item {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 12px;
+}
+
+.info-item .i-label {
+    display: block;
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.info-item strong, .info-item span {
+    font-size: 13px;
+    color: #111;
+}
+
+.crypto-badge-box {
+    margin-top: 30px;
+    background: #f9f9f9;
+    border: 1px dashed #ccc;
+    padding: 12px;
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    color: #333;
+}
+
+/* FORM STYLING */
+.archive-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: #666;
+    font-weight: 700;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    background: #f8f9fa;
+    border: 1px solid #d1d5db;
+    padding: 10px 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    color: #111;
+    outline: none;
+    border-radius: 0;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-color: #000;
+    background: #fff;
+}
+
+.btn-dark-submit {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: 10px;
+}
+
+.btn-dark-submit:hover {
+    background: #0d66ec;
+}
+
+/* RESPONSIVE BREAKPOINT FOR CONTACT GRID */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
